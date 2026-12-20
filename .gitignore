@@ -1,0 +1,22 @@
+# Environnement virtuel & caches Python
+venv/
+__pycache__/
+*.pyc
+
+# Version 1 sans module vocal
+controle_gestuel_v1.py
+
+# Modèle vocal lourd (téléchargé via les instructions du README)
+vosk-model-small-fr-0.22/
+vosk-model-fr.zip
+
+# Fichiers du second projet (PlantVillage) & notes d'oral
+*.h5
+classes.json
+comparaison_modele*
+courbes_apprentissag*
+fiche_revision.txt
+inference_temps_reel.py
+Projet_PlantVillage*
+SCRIPT ORAL*
+Soutenance_Vision*
